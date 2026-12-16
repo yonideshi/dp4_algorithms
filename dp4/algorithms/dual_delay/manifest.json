@@ -1,0 +1,30 @@
+{
+  "program": 10,
+  "name": "Dual Delay",
+  "slug": "dual_delay",
+  "prefix": "dd",
+  "abi": {
+    "state_type": "dd_nv_state_t",
+    "init": "dd_nv_init",
+    "apply_writes": "dd_nv_apply_writes",
+    "apply_params": "dd_nv_apply_params",
+    "apply_live": "dd_nv_apply_live",
+    "process": "dd_nv_process",
+    "run_sample": "dd_nv_run_sample",
+    "meta_symbol": "dp4_dual_delay_native_program_meta",
+    "adapter_init": "dd_nv_registry_init",
+    "adapter_apply": "dd_nv_registry_apply",
+    "adapter_apply_live": "dd_nv_registry_apply_live",
+    "adapter_process": "dd_nv_registry_process",
+    "adapter_free": "dd_nv_registry_free",
+    "gprs": "dd_nv_gprs",
+    "adapter_gprs": "dd_nv_registry_gprs",
+    "nstep_macro": "DD_NV_NSTEP",
+    "nparams": 10,
+    "adapter_nparams": 12,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

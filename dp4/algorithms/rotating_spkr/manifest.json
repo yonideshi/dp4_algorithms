@@ -1,0 +1,30 @@
+{
+  "program": 16,
+  "name": "Rotating Spkr",
+  "slug": "rotating_spkr",
+  "prefix": "rs",
+  "abi": {
+    "state_type": "rs_nv_state_t",
+    "init": "rs_nv_init",
+    "apply_writes": "rs_nv_apply_writes",
+    "apply_params": "rs_nv_apply_params",
+    "apply_live": "rs_nv_apply_live",
+    "process": "rs_nv_process",
+    "run_sample": "rs_nv_run_sample",
+    "meta_symbol": "dp4_rotating_spkr_native_program_meta",
+    "adapter_init": "rs_nv_registry_init",
+    "adapter_apply": "rs_nv_registry_apply",
+    "adapter_apply_live": "rs_nv_registry_apply_live",
+    "adapter_process": "rs_nv_registry_process",
+    "adapter_free": "rs_nv_registry_free",
+    "gprs": "rs_nv_gprs",
+    "adapter_gprs": "rs_nv_registry_gprs",
+    "nstep_macro": "RS_NV_NSTEP",
+    "nparams": 8,
+    "adapter_nparams": 10,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

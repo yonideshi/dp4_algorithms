@@ -1,0 +1,30 @@
+{
+  "program": 56,
+  "name": "Ring Modulator",
+  "slug": "ring_modulator",
+  "prefix": "rm",
+  "abi": {
+    "state_type": "rm_nv_state_t",
+    "init": "rm_nv_init",
+    "apply_writes": "rm_nv_apply_writes",
+    "apply_params": "rm_nv_apply_params",
+    "apply_live": "rm_nv_apply_live",
+    "process": "rm_nv_process",
+    "run_sample": "rm_nv_run_sample",
+    "meta_symbol": "dp4_ring_modulator_native_program_meta",
+    "adapter_init": "rm_nv_registry_init",
+    "adapter_apply": "rm_nv_registry_apply",
+    "adapter_apply_live": "rm_nv_registry_apply_live",
+    "adapter_process": "rm_nv_registry_process",
+    "adapter_free": "rm_nv_registry_free",
+    "gprs": "rm_nv_gprs",
+    "adapter_gprs": "rm_nv_registry_gprs",
+    "nstep_macro": "RM_NV_NSTEP",
+    "nparams": 3,
+    "adapter_nparams": 5,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

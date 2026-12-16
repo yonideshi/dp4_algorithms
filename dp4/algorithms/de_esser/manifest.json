@@ -1,0 +1,30 @@
+{
+  "program": 41,
+  "name": "De-esser",
+  "slug": "de_esser",
+  "prefix": "de",
+  "abi": {
+    "state_type": "de_nv_state_t",
+    "init": "de_nv_init",
+    "apply_writes": "de_nv_apply_writes",
+    "apply_params": "de_nv_apply_params",
+    "apply_live": "de_nv_apply_live",
+    "process": "de_nv_process",
+    "run_sample": "de_nv_run_sample",
+    "meta_symbol": "dp4_de_esser_native_program_meta",
+    "adapter_init": "de_nv_registry_init",
+    "adapter_apply": "de_nv_registry_apply",
+    "adapter_apply_live": "de_nv_registry_apply_live",
+    "adapter_process": "de_nv_registry_process",
+    "adapter_free": "de_nv_registry_free",
+    "gprs": "de_nv_gprs",
+    "adapter_gprs": "de_nv_registry_gprs",
+    "nstep_macro": "DE_NV_NSTEP",
+    "nparams": 19,
+    "adapter_nparams": 21,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "program": 21,
+  "name": "8 Voice Chorus",
+  "slug": "eight_voice_chorus",
+  "prefix": "evc",
+  "abi": {
+    "state_type": "evc_nv_state_t",
+    "init": "evc_nv_init",
+    "apply_writes": "evc_nv_apply_writes",
+    "apply_params": "evc_nv_apply_params",
+    "apply_live": "evc_nv_apply_live",
+    "process": "evc_nv_process",
+    "run_sample": "evc_nv_run_sample",
+    "meta_symbol": "dp4_eight_voice_chorus_native_program_meta",
+    "adapter_init": "evc_nv_registry_init",
+    "adapter_apply": "evc_nv_registry_apply",
+    "adapter_apply_live": "evc_nv_registry_apply_live",
+    "adapter_process": "evc_nv_registry_process",
+    "adapter_free": "evc_nv_registry_free",
+    "gprs": "evc_nv_gprs",
+    "adapter_gprs": "evc_nv_registry_gprs",
+    "nstep_macro": "EVC_NV_NSTEP",
+    "nparams": 7,
+    "adapter_nparams": 9,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

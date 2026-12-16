@@ -1,0 +1,30 @@
+{
+  "program": 53,
+  "name": "EQ-DDL-withLFO",
+  "slug": "eq_ddl_withlfo",
+  "prefix": "edw",
+  "abi": {
+    "state_type": "edw_nv_state_t",
+    "init": "edw_nv_init",
+    "apply_writes": "edw_nv_apply_writes",
+    "apply_params": "edw_nv_apply_params",
+    "apply_live": "edw_nv_apply_live",
+    "process": "edw_nv_process",
+    "run_sample": "edw_nv_run_sample",
+    "meta_symbol": "dp4_eq_ddl_withlfo_native_program_meta",
+    "adapter_init": "edw_nv_registry_init",
+    "adapter_apply": "edw_nv_registry_apply",
+    "adapter_apply_live": "edw_nv_registry_apply_live",
+    "adapter_process": "edw_nv_registry_process",
+    "adapter_free": "edw_nv_registry_free",
+    "gprs": "edw_nv_gprs",
+    "adapter_gprs": "edw_nv_registry_gprs",
+    "nstep_macro": "EDW_NV_NSTEP",
+    "nparams": 15,
+    "adapter_nparams": 17,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

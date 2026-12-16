@@ -1,0 +1,28 @@
+# Build outputs
+/dp4/c/dp4_render
+/dp4/c/dp4_native_render
+/dp4/c/engine_bench
+/dp4/c/bench/lib_api_test
+/dp4/c/libobj/
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+
+# Audio/build junk
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

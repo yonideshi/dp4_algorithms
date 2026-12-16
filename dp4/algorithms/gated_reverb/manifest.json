@@ -1,0 +1,30 @@
+{
+  "program": 7,
+  "name": "Gated Reverb",
+  "slug": "gated_reverb",
+  "prefix": "gr",
+  "abi": {
+    "state_type": "gr_nv_state_t",
+    "init": "gr_nv_init",
+    "apply_writes": "gr_nv_apply_writes",
+    "apply_params": "gr_nv_apply_params",
+    "apply_live": "gr_nv_apply_live",
+    "process": "gr_nv_process",
+    "run_sample": "gr_nv_run_sample",
+    "meta_symbol": "dp4_gated_reverb_native_program_meta",
+    "adapter_init": "gr_nv_registry_init",
+    "adapter_apply": "gr_nv_registry_apply",
+    "adapter_apply_live": "gr_nv_registry_apply_live",
+    "adapter_process": "gr_nv_registry_process",
+    "adapter_free": "gr_nv_registry_free",
+    "gprs": "gr_nv_gprs",
+    "adapter_gprs": "gr_nv_registry_gprs",
+    "nstep_macro": "GR_NV_NSTEP",
+    "nparams": 17,
+    "adapter_nparams": 19,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "program": 17,
+  "name": "EQ-Compressor",
+  "slug": "eq_compressor",
+  "prefix": "ec",
+  "abi": {
+    "state_type": "ec_nv_state_t",
+    "init": "ec_nv_init",
+    "apply_writes": "ec_nv_apply_writes",
+    "apply_params": "ec_nv_apply_params",
+    "apply_live": "ec_nv_apply_live",
+    "process": "ec_nv_process",
+    "run_sample": "ec_nv_run_sample",
+    "meta_symbol": "dp4_eq_compressor_native_program_meta",
+    "adapter_init": "ec_nv_registry_init",
+    "adapter_apply": "ec_nv_registry_apply",
+    "adapter_apply_live": "ec_nv_registry_apply_live",
+    "adapter_process": "ec_nv_registry_process",
+    "adapter_free": "ec_nv_registry_free",
+    "gprs": "ec_nv_gprs",
+    "adapter_gprs": "ec_nv_registry_gprs",
+    "nstep_macro": "EC_NV_NSTEP",
+    "nparams": 13,
+    "adapter_nparams": 15,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "program": 12,
+  "name": "Parametric EQ",
+  "slug": "parametric_eq",
+  "prefix": "pe",
+  "abi": {
+    "state_type": "pe_nv_state_t",
+    "init": "pe_nv_init",
+    "apply_writes": "pe_nv_apply_writes",
+    "apply_params": "pe_nv_apply_params",
+    "apply_live": "pe_nv_apply_live",
+    "process": "pe_nv_process",
+    "run_sample": "pe_nv_run_sample",
+    "meta_symbol": "dp4_parametric_eq_native_program_meta",
+    "adapter_init": "pe_nv_registry_init",
+    "adapter_apply": "pe_nv_registry_apply",
+    "adapter_apply_live": "pe_nv_registry_apply_live",
+    "adapter_process": "pe_nv_registry_process",
+    "adapter_free": "pe_nv_registry_free",
+    "gprs": "pe_nv_gprs",
+    "adapter_gprs": "pe_nv_registry_gprs",
+    "nstep_macro": "PE_NV_NSTEP",
+    "nparams": 11,
+    "adapter_nparams": 13,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

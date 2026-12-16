@@ -1,0 +1,30 @@
+{
+  "program": 11,
+  "name": "Tempo Delay",
+  "slug": "tempo_delay",
+  "prefix": "td",
+  "abi": {
+    "state_type": "td_nv_state_t",
+    "init": "td_nv_init",
+    "apply_writes": "td_nv_apply_writes",
+    "apply_params": "td_nv_apply_params",
+    "apply_live": "td_nv_apply_live",
+    "process": "td_nv_process",
+    "run_sample": "td_nv_run_sample",
+    "meta_symbol": "dp4_tempo_delay_native_program_meta",
+    "adapter_init": "td_nv_registry_init",
+    "adapter_apply": "td_nv_registry_apply",
+    "adapter_apply_live": "td_nv_registry_apply_live",
+    "adapter_process": "td_nv_registry_process",
+    "adapter_free": "td_nv_registry_free",
+    "gprs": "td_nv_gprs",
+    "adapter_gprs": "td_nv_registry_gprs",
+    "nstep_macro": "TD_NV_NSTEP",
+    "nparams": 7,
+    "adapter_nparams": 9,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

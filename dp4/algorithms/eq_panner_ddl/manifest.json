@@ -1,0 +1,30 @@
+{
+  "program": 40,
+  "name": "EQ-Panner-DDL",
+  "slug": "eq_panner_ddl",
+  "prefix": "epd",
+  "abi": {
+    "state_type": "epd_nv_state_t",
+    "init": "epd_nv_init",
+    "apply_writes": "epd_nv_apply_writes",
+    "apply_params": "epd_nv_apply_params",
+    "apply_live": "epd_nv_apply_live",
+    "process": "epd_nv_process",
+    "run_sample": "epd_nv_run_sample",
+    "meta_symbol": "dp4_eq_panner_ddl_native_program_meta",
+    "adapter_init": "epd_nv_registry_init",
+    "adapter_apply": "epd_nv_registry_apply",
+    "adapter_apply_live": "epd_nv_registry_apply_live",
+    "adapter_process": "epd_nv_registry_process",
+    "adapter_free": "epd_nv_registry_free",
+    "gprs": "epd_nv_gprs",
+    "adapter_gprs": "epd_nv_registry_gprs",
+    "nstep_macro": "EPD_NV_NSTEP",
+    "nparams": 15,
+    "adapter_nparams": 17,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

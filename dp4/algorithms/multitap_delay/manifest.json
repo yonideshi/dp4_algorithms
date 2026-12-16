@@ -1,0 +1,30 @@
+{
+  "program": 9,
+  "name": "MultiTap Delay",
+  "slug": "multitap_delay",
+  "prefix": "md",
+  "abi": {
+    "state_type": "md_nv_state_t",
+    "init": "md_nv_init",
+    "apply_writes": "md_nv_apply_writes",
+    "apply_params": "md_nv_apply_params",
+    "apply_live": "md_nv_apply_live",
+    "process": "md_nv_process",
+    "run_sample": "md_nv_run_sample",
+    "meta_symbol": "dp4_multitap_delay_native_program_meta",
+    "adapter_init": "md_nv_registry_init",
+    "adapter_apply": "md_nv_registry_apply",
+    "adapter_apply_live": "md_nv_registry_apply_live",
+    "adapter_process": "md_nv_registry_process",
+    "adapter_free": "md_nv_registry_free",
+    "gprs": "md_nv_gprs",
+    "adapter_gprs": "md_nv_registry_gprs",
+    "nstep_macro": "MD_NV_NSTEP",
+    "nparams": 17,
+    "adapter_nparams": 19,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

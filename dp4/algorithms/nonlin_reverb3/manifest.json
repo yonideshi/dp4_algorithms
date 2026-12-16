@@ -1,0 +1,30 @@
+{
+  "program": 59,
+  "name": "NonLin Reverb3",
+  "slug": "nonlin_reverb3",
+  "prefix": "nr59",
+  "abi": {
+    "state_type": "nr59_nv_state_t",
+    "init": "nr59_nv_init",
+    "apply_writes": "nr59_nv_apply_writes",
+    "apply_params": "nr59_nv_apply_params",
+    "apply_live": "nr59_nv_apply_live",
+    "process": "nr59_nv_process",
+    "run_sample": "nr59_nv_run_sample",
+    "meta_symbol": "dp4_nonlin_reverb3_native_program_meta",
+    "adapter_init": "nr59_nv_registry_init",
+    "adapter_apply": "nr59_nv_registry_apply",
+    "adapter_apply_live": "nr59_nv_registry_apply_live",
+    "adapter_process": "nr59_nv_registry_process",
+    "adapter_free": "nr59_nv_registry_free",
+    "gprs": "nr59_nv_gprs",
+    "adapter_gprs": "nr59_nv_registry_gprs",
+    "nstep_macro": "NR59_NV_NSTEP",
+    "nparams": 21,
+    "adapter_nparams": 23,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}

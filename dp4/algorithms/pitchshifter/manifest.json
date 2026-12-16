@@ -1,0 +1,30 @@
+{
+  "program": 26,
+  "name": "PitchShifter",
+  "slug": "pitchshifter",
+  "prefix": "p",
+  "abi": {
+    "state_type": "p_nv_state_t",
+    "init": "p_nv_init",
+    "apply_writes": "p_nv_apply_writes",
+    "apply_params": "p_nv_apply_params",
+    "apply_live": "p_nv_apply_live",
+    "process": "p_nv_process",
+    "run_sample": "p_nv_run_sample",
+    "meta_symbol": "dp4_pitchshifter_native_program_meta",
+    "adapter_init": "p_nv_registry_init",
+    "adapter_apply": "p_nv_registry_apply",
+    "adapter_apply_live": "p_nv_registry_apply_live",
+    "adapter_process": "p_nv_registry_process",
+    "adapter_free": "p_nv_registry_free",
+    "gprs": "p_nv_gprs",
+    "adapter_gprs": "p_nv_registry_gprs",
+    "nstep_macro": "P_NV_NSTEP",
+    "nparams": 11,
+    "adapter_nparams": 13,
+    "allow_input": 1
+  },
+  "generated": {
+    "compiler_version": "dp4-native-0.2"
+  }
+}
